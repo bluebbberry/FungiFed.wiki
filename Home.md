@@ -12,8 +12,6 @@ General:
 
 - [Fungi Behaviour](https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-Behaviour)
 
-- [A-Fungi's-Lifecycle](https://github.com/bluebbberry/FediFungiHost/wiki/A-Fungi's-Lifecycle)
-
 More Specific:
 
 - [Fungi Datastructures](https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-Datastructures)
