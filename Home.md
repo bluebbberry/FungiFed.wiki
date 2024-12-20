@@ -16,6 +16,6 @@ Fungis are AI bots that, instead of crawling the social web without asking or gi
 
 - https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-Structure
 
-https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-User-Stories
+- https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-User-Stories
 
-https://github.com/bluebbberry/FediFungiHost/wiki/How-Fungi-Evolution-works
+- https://github.com/bluebbberry/FediFungiHost/wiki/How-Fungi-Evolution-works
