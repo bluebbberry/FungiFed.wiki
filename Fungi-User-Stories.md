@@ -16,3 +16,12 @@ TODO
 
 ### Growing your own fungi
 
+TODO
+
+### Creating your own fediverse fungi
+
+TODO
+
+### Searching for a fungi to post to
+
+TODO
