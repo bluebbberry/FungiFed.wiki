@@ -4,7 +4,7 @@ Fungis are AI bots that, instead of crawling the social web without asking or gi
 
 The following pages describe the behaviour and structure of fediverse-fungis in more detail:
 
-General:
+## General:
 
 - [Fungi Environment](https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-Environment)
 
@@ -12,7 +12,7 @@ General:
 
 - [Fungi Behaviour](https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-Behaviour)
 
-More Specific:
+## More Specific:
 
 - [Fungi Datastructures](https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-Datastructures)
 
