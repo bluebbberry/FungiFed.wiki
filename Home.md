@@ -16,8 +16,8 @@ The following pages describe the behaviour and structure of fediverse-fungis in 
 
 - [Fungi Environment](https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-Environment)
 
-- https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-Structure
+- [Fungi Structures](https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-Structure)
 
-- https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-User-Stories
+- [Fungi User Stories](https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-User-Stories)
 
-- https://github.com/bluebbberry/FediFungiHost/wiki/How-Fungi-Evolution-works
+- [Fungi Evolution](https://github.com/bluebbberry/FediFungiHost/wiki/How-Fungi-Evolution-works)
