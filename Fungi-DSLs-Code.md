@@ -1,0 +1,1 @@
+Can be a static rule system, a programming language or an AI model.
