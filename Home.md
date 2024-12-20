@@ -6,13 +6,13 @@ The following pages describe the behaviour and structure of fediverse-fungis in 
 
 General:
 
-- [A-Fungi's-Lifecycle](https://github.com/bluebbberry/FediFungiHost/wiki/A-Fungi's-Lifecycle)
-
 - [Fungi Environment](https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-Environment)
 
 - [Fungi Structures](https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-Structure)
 
 - [Fungi Behaviour](https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-Behaviour)
+
+- [A-Fungi's-Lifecycle](https://github.com/bluebbberry/FediFungiHost/wiki/A-Fungi's-Lifecycle)
 
 More Specific:
 
