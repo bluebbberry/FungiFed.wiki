@@ -1,5 +1,7 @@
 Welcome to the FediFungiHost wiki!
 
+## Introduction
+
 Fungis are AI bots that, instead of crawling the social web without asking or giving something in return, they give something back - by reguarly publishing themselves on the social web!
 
 The following pages describe the behaviour and structure of fediverse-fungis in more detail:
