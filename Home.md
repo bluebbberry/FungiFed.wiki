@@ -4,17 +4,17 @@ Fungis are AI bots that, instead of crawling the social web without asking or gi
 
 The following pages describe the behaviour and structure of fediverse-fungis in more detail:
 
-- [A-Fungi's-Lifecycle](/FediFungiHost/wiki/A-Fungi's-Lifecycle)
+- [A-Fungi's-Lifecycle](https://github.com/bluebbberry/FediFungiHost/wiki/A-Fungi's-Lifecycle)
 
-- https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-Data-Streams
+- [Fungi Environment](https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-Data-Streams)
 
-- https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-Behaviour
+- [Fungi Behaviour](https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-Behaviour)
 
-- https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-Datastructures
+- [Fungi Datastructures](https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-Datastructures)
 
-- https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-DSLs-aka-Code
+- [Fungi DSLs aka code](https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-DSLs-aka-Code)
 
-- https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-Environment
+- [Fungi Environment](https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-Environment)
 
 - https://github.com/bluebbberry/FediFungiHost/wiki/Fungi-Structure
 
