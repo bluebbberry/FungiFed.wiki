@@ -14,7 +14,9 @@ What's the goal of this project? It tries to realize mainly two things:
 
 ### Further explanation
 
-The bridge between the WWW and the social web is already done by humans by linking content, posting it directly on the social web or making a website directly part of the social web.
+Currently, AI agents are already published to the WWW, but they cannot be easily be reached by machines. The idea would be to make their description a part of the semantic web and by this enable new collaboration between machines and give more power to the users, who interact with these bots.
+
+Overall, the bridge between the WWW and the social web is already done by humans by linking content, posting it directly on the social web or making a website directly part of the social web.
 
 Could a similar thing happen with the semantic web? Let's see.
 
