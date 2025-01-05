@@ -6,4 +6,4 @@
 
 Programs that operate on the intersection between social and semantic web are here called "mycerial", because together they form a mycelium network.
 
-Goal: Mycelium Network Protocol (MNP), which builds on the ActivityPub-Protocol, the RDF-notation and decentralized federated learning protocols.
+Goal: Mycelium Network Protocol (MNP), which builds on the ActivityPub-Protocol, the RDF-notation and decentralized federated learning protocols/evolutionary algorithms.
