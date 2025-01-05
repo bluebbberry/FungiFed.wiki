@@ -17,4 +17,4 @@ Open question:
 - How are updates send? Probably not all over ActivityPub (there needs to be a better solution here).
 - When and how are the information written back to the semantic web (much of the information should be openly available)
 - Related to the last question: other fungus apps need to easily join, this needs to be always taken into account
-- There doesn't exist a WWW-protocol (only HTTP/HTTPS) - what is actually the protocol to enable the mycelium web/mycelium network/world wide wood? -> Its a protocol for collaboration between semantic/social web agents -> Semantic-social-Web Agent Collaboration Protocol (SACP)
+- There doesn't exist a WWW-protocol (only HTTP/HTTPS) - what is actually the protocol to enable the mycelium web/mycelium network/world wide wood? -> Its a protocol for collaboration between semantic/social web agents -> Semantic-/Social-Web Agent Coordination Protocol (SACP)
