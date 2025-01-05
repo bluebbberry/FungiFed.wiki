@@ -10,4 +10,10 @@ Goal: Mycelium Network Protocol (MNP), which builds on the ActivityPub-Protocol,
 
 A myeclium program "lives" on semantic/linked data defined by RDF. That's like the backend in traditional applications. Its available to users through ActivityPub. The basic communication between other mycelium programs also goes over ActivityPub but builds on other federated learning protocols like ?.
 
-For example, a fungus-app would load its data from a certain point on the semantic web. This data it would get from scraping certain parts of the social web (for example a certain hashtag). There it would also find other fungi that are currently active and would anounce itself to join the calculation. Occasionally, calculation results would be written back to the semantic web. At the same time, the mycelium network would be available to users through ActivityPub.
+For example, a fungus-app would load its data from a certain point on the semantic web. This data it would get from scraping certain parts of the social web (for example a certain hashtag). There it would also find other fungi that are currently active and would anounce itself to join the calculation. Occasionally, calculation results would be written back to the semantic web. At the same time, the mycelium network would be available to users through ActivityPub. Even the protocol for training itself would be configurable, also, users could make their own data available for training by anouncing it under the hashtag, for example by making their SOLID pod available.
+
+Open question:
+- Specification of this protocol.
+- How are updates send? Probably not all over ActivityPub (there needs to be a better solution here).
+- When and how are the information written back to the semantic web (much of the information should be openly available)
+- Related to the last question: other fungus apps need to easily join, this needs to be always taken into account
